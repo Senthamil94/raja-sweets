@@ -308,14 +308,14 @@
     });
   })();
 
-  /* ---- Black Friday Special flyer ---- */
+  /* ---- Weekend Special flyer ---- */
   (function () {
-    var PROMO_ENABLED = false;
+    var PROMO_ENABLED = true;
     var root = $("#promo");
     if (!PROMO_ENABLED || !root) return;
 
-    var EXPIRES = Date.parse("2026-11-30T07:59:59.000Z"); /* Nov 29, 2026 11:59pm PT */
-    var KEY = "rajaPromoBf10Nov2026";
+    var EXPIRES = Date.parse("2026-12-07T07:59:59.000Z"); /* Dec 6, 2026 11:59pm PT */
+    var KEY = "rajaPromoTreat10Dec2026";
     var closeBtn = $("#promoClose", root);
     var lastFocus = null;
 
